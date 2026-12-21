@@ -202,3 +202,12 @@ LinkedIn: https://www.linkedin.com/in/dipankar2026p
 
 Email: neelkanthsphuta.ai@gmail.com
 
+
+
+## ⚛️ Quantum Readiness & Accountable Governance
+
+NeelkanthSphuta.Ai treats quantum readiness as an emerging enterprise resilience and governance concern, with immediate attention to cryptographic inventory, post-quantum migration planning, supplier visibility, cryptographic agility, and accountable change control.
+
+The public positioning must remain precise: the Neelkanth Protocol has a **proposed governance specification**; this is not a claim of deployed PQC, quantum-safe infrastructure, quantum-computing capability, certification, or regulatory endorsement. Any public statement of implementation or readiness must identify scope, date, evidence, exclusions, and residual risk.
+
+Technical governance specification: [Neelkanth Quantum Readiness & Post-Quantum Governance](https://github.com/dipankar1055-sketch/neelkanth-enterprise-pilot/blob/main/docs/quantum-readiness-governance.md).
