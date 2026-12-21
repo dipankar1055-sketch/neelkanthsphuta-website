@@ -204,6 +204,15 @@ Email: neelkanthsphuta.ai@gmail.com
 
 
 
+## 📚 NASSCOM Publications
+
+Selected NASSCOM practitioner articles and reports are indexed in [NASSCOM Publications](docs/nasscom-publications.md). The index links to the original NASSCOM-hosted publications:
+
+- [AI Adoption Is Not Operational Transformation: Five Questions Every GCC Leader Must Answer](https://community.nasscom.in/communities/current-issues/ai-adoption-not-operational-transformation-five-questions-every-gcc)
+- [India's Workforce Capacity Challenge: Beyond Headcount to Productivity and Accountability](https://community.nasscom.in/report/bpm/indias-workforce-capacity-challenge-beyond-headcount-productivity-and-accountability)
+- [From Workforce Decisions to Enterprise Value](https://community.nasscom.in/report/current-issues/workforce-decisions-enterprise-value)
+- [From FTE Optimisation to Enterprise Capability Intelligence: A Frontline-to-C-Suite Framework](https://community.nasscom.in/communities/engagement/fte-optimisation-enterprise-capability-intelligence-frontline-c-suite)
+
 ## ⚛️ Quantum Readiness & Accountable Governance
 
 NeelkanthSphuta.Ai treats quantum readiness as an emerging enterprise resilience and governance concern, with immediate attention to cryptographic inventory, post-quantum migration planning, supplier visibility, cryptographic agility, and accountable change control.
