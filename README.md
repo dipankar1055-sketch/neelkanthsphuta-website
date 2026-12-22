@@ -1,4 +1,6 @@
 # neelkanthsphuta-website
+
+<a href="https://lounge.ai/@dipankar1055-sketch"><img src="https://lounge.ai/api/badge/dipankar1055-sketch" alt="Dipankar Kundu on AI Lounge" height="28"></a>
 NeelkanthSphuta.Ai — Website. Making AI Governance Provable. Execution-layer AI governance, enterprise transformation, community governance, and career positioning. HAT-ID + Trace-ID architecture.
 🛡️ NeelkanthSphuta.Ai — Website
 Making AI Governance Provable.
