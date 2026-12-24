@@ -222,3 +222,14 @@ NeelkanthSphuta.Ai treats quantum readiness as an emerging enterprise resilience
 The public positioning must remain precise: the Neelkanth Protocol has a **proposed governance specification**; this is not a claim of deployed PQC, quantum-safe infrastructure, quantum-computing capability, certification, or regulatory endorsement. Any public statement of implementation or readiness must identify scope, date, evidence, exclusions, and residual risk.
 
 Technical governance specification: [Neelkanth Quantum Readiness & Post-Quantum Governance](https://github.com/dipankar1055-sketch/neelkanth-enterprise-pilot/blob/main/docs/quantum-readiness-governance.md).
+
+
+## 🔎 Canonical Person, Organization & Website Structured Data
+
+The canonical Schema.org JSON-LD graph for the founder, NeelkanthSphuta.Ai, and this website is maintained at [structured-data/person-organization.jsonld](structured-data/person-organization.jsonld).
+
+It defines stable `@id` references for the Person, Organization, and WebSite entities, links the founder to the organization, and uses the currently published website URL: `https://neelkanthsphuta.lovable.app/`.
+
+**Implementation status:** this repository currently contains the canonical JSON-LD source file. It is not yet injected into a rendered page because the repository's current tracked content does not include the website HTML/layout or application entry point. When the website rendering source is added or identified, include the graph in the document `<head>` as an `application/ld+json` script and validate the rendered page before deployment.
+
+Keep public identity details accurate. Do not add a residential street address, personal email, unverified credentials, or unsupported employment/partnership claims to this graph. Update the canonical file first whenever approved public identity links or organizational details change.

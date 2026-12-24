@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://neelkanthsphuta.lovable.app/#person",
+      "name": "Dipankar Kundu",
+      "jobTitle": "BFSI & BPM/BPS Leader | Acting Practice Lead",
+      "description": "BFSI and banking operations leader with experience across AML/KYC, financial crime operations, sanctions screening, TradeOps, first-line controls, workforce capability, and accountable AI governance.",
+      "url": "https://neelkanthsphuta.lovable.app/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "addressCountry": "IN"
+      },
+      "knowsAbout": [
+        "Banking Operations",
+        "BFSI",
+        "BPO and BPM Operations",
+        "AML and KYC",
+        "Financial Crime Operations",
+        "Sanctions Screening",
+        "Trade Operations",
+        "First-Line Risk and Controls",
+        "Operational Excellence",
+        "Workforce Capability",
+        "Accountable AI",
+        "AI Governance",
+        "AI Decision Assurance",
+        "Quantum Computing Research",
+        "Post-Quantum Cryptography Research"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/dipankar2026p/",
+        "https://www.instagram.com/dipankark0757/",
+        "https://community.nasscom.in/user/105552/profile",
+        "https://dipankarkunduai.substack.com/",
+        "https://www.facebook.com/dips1055"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://neelkanthsphuta.lovable.app/#organization",
+      "name": "NeelkanthSphuta.Ai",
+      "url": "https://neelkanthsphuta.lovable.app/",
+      "slogan": "Making AI Governance Provable",
+      "description": "An independent initiative focused on human-governed operations, accountable AI, AI governance and decision assurance, operational resilience, research, and practitioner training.",
+      "founder": {
+        "@id": "https://neelkanthsphuta.lovable.app/#person"
+      },
+      "telephone": "+91-95389-00861",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Bengaluru"
+        },
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Place",
+          "name": "Worldwide"
+        }
+      ],
+      "knowsAbout": [
+        "AI Governance",
+        "AI Decision Assurance",
+        "Accountable AI",
+        "Operational Resilience",
+        "Banking and BFSI Operations",
+        "AML and KYC",
+        "Financial Crime Controls",
+        "Trade Operations",
+        "Practitioner Training",
+        "Quantum Readiness",
+        "Post-Quantum Cryptography Research"
+      ],
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=1151091501428144",
+        "https://github.com/dipankar1055-sketch/neelkanth-community-edition"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://neelkanthsphuta.lovable.app/#website",
+      "url": "https://neelkanthsphuta.lovable.app/",
+      "name": "NeelkanthSphuta.Ai",
+      "publisher": {
+        "@id": "https://neelkanthsphuta.lovable.app/#organization"
+      },
+      "about": {
+        "@id": "https://neelkanthsphuta.lovable.app/#person"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
